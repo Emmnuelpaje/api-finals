@@ -1,0 +1,39 @@
+body {
+    background: black;
+    color: #c77dff;
+    overflow: hidden;
+}
+
+.title {
+    color: #c77dff;
+    font-weight: bold;
+}
+
+.btn-purple {
+    background: #7b2cbf;
+    color: white;
+}
+
+.btn-purple:hover {
+    background: #9d4edd;
+}
+
+pre {
+    background: #111;
+    color: #c77dff;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Falling hearts */
+#particles span {
+    position: absolute;
+    top: -10px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
